@@ -1,20 +1,12 @@
-import ColorChangerApp from '../PaulActivity/ColorChangerApp';
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
-import React, { useState } from 'react';
-import CounterApp from './CounterApp';
-import ColorChangerApp from './ColorChangerApp';
-
+import { StyleSheet, View } from 'react-native';
+import React from 'react';
+import Dashboard from './Dashboard';
 
 export default function App() {
-  
-
   return (
-    <View style={[styles.container, { backgroundColor: bgColor }]}>
-      <CounterApp/>
-      <ColorChangerApp />
-
-      
+    <View style={styles.container}>
+      <Dashboard />
       <StatusBar style="auto" />
     </View>
   );
@@ -23,8 +15,6 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-    padding: 10,
+    backgroundColor: '#fff',
   },
 });
